@@ -18,6 +18,7 @@ permalink: /teaching/
 
   **PhD students**: 
 
+- Co-promotor Dimitrios Grafanakis,  Radboud University (September 2026)
 - Co-promotor Gijs Burghoorn,  Radboud University (December 2025)
 - Co-promotor Senna van Hoek,  Radboud University (January 2024)
 - Co-promotor Asmita Adhikary,  Radboud University (March 2022)
@@ -51,6 +52,8 @@ If you enjoy embedded systems and are seeking a project that combines hands-on w
   
 - **Research Internship**: 
 
+  * *Supporting Governance, Risk, and Compliance at a Cybersecurity Company*, Laurean Duma,(November 2026)
+  * *Columnar Logs (Live)  Converting AWS SES service logs to Parquet as they land*,Amazon AWS, Alexandru Aioanei (November 2026)
   * *Investigating Android Auto*, George-Nicolas Nadejde, NFI, (February 2026)
   * *The Erase That Didn’t Happen: EMFI Effects on STM32 RDP Downgrade*, Chris Musteata, NFI, (February 2026) 
   * *Design and Implementation of a Reliable and Energy-Efficient IoT Gateway for Soil Monitoring*, Rick Litjens (June 2025)

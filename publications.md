@@ -8,9 +8,9 @@ permalink: /Publications/
 
 **New work**
 
-**Vogls: a Fast Interactive Full-timing Simulator for Pre-silicon Power Side-Channel Analysis**, Gijs Burghoorn, Ileana Buhan and Lejla Batina,  DTFS 2026 (short paper), [Link arXiv](https://arxiv.org/abs/2607.15782)
+**Vogls: a Fast Interactive Full-timing Simulator for Pre-silicon Power Side-Channel Analysis**, Gijs Burghoorn, Ileana Buhan and Lejla Batina,  DTFS 2026 (short paper), [Link arXiv](https://arxiv.org/abs/2607.15782), [Volgs](https://www.vogls.nl/)
 
-**Root-Cause Analysis of Power Side-Channel Leaks in RISC-V Cryptographic Implementations**,  Asmita Adhikary, Abraham Basurto-Becera, Lejla Batina, Ileana Buhan, and Durba Chatterjee, [Link to eprint version]( https://eprint.iacr.org/2026/131)
+**Root-Cause Analysis of Power Side-Channel Leaks in RISC-V Cryptographic Implementations**,  Asmita Adhikary, Abraham Basurto-Becera, Lejla Batina, Ileana Buhan, and Durba Chatterjee, (CiC, Volume 3, Issue 3) [Link to full publication]( https://cic.iacr.org/p/3/3/46)
 
 **Published**
 
